@@ -51,8 +51,10 @@
 <br/>
 <br/>
 
-<p align="center">
+<p align="justify">
   <img src="https://github.com/isabelleysseric/Massive-data-processing/blob/main/images/massive_data_processing_output_3.png" /><br/>
+</p>
+<p align="center">
   <img src="https://github.com/isabelleysseric/Massive-data-processing/blob/main/images/massive_data_processing_output_4.png" /><br/>
   <i>Figure: Calcul du temps d'execution</i><br/>
 </p>
