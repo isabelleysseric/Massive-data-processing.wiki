@@ -1,4 +1,4 @@
-# Traitement de données massives avec Python
+# Traitement de données massives: Analyse de sentiments avec les avis d'Amazon
 <br/>
 <br/>
 
@@ -13,7 +13,7 @@
 
 ## Telechargement
 
-<p align='justify'>On peut constater qu'il y a des valeurs manquantes dans le fichier "<i>Amazon_Unlocked_Mobile.csv</i>" dans les colonnes essentielles comme la marque du produit "<i>Brand Name</i>" et celle des commentaires "<i>Reviews</i>" qui nous seront utiles pour les prochaines questions. Il a donc été nécessaire de supprimer les lignes concernées.</p><br/>
+<p align='justify'>On peut constater qu'il y a des valeurs manquantes dans le fichier "<i>Amazon_Unlocked_Mobile.csv</i>"[1] dans les colonnes essentielles comme la marque du produit "<i>Brand Name</i>" et celle des commentaires "<i>Reviews</i>" qui nous seront utiles pour les prochaines questions. Il a donc été nécessaire de supprimer les lignes concernées.</p><br/>
 
 <p align='justify'>J'ai créé un nouveau fichier en vue de la prochaine question. J'ai supprimé les colonnes qui ne nous intéressent pas pour garder seulement celles de "<i>Brand Name</i>" et "<i>Reviews</i>".</p><br/>
 
@@ -90,3 +90,10 @@
 </p>
 <br/>
 <br/>
+
+
+## Refecences
+
+<p align="justify">[1] Fichier Amazon "<a href="https://www.kaggle.com/datasets/nehasontakke/amazon-unlocked-mobilecsv">amazon-unlocked-mobile.csv</a>' lors du concour Kaggle d'analyse de sentiments sur les avis d'Amazon.</p>
+<br/>
+
