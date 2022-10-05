@@ -67,12 +67,6 @@
 
 ### Creation d'une nouvelle base de données
 <p align="justify">Après manipulation avec les requêtes SQL, je constate qu'il serait plus facile de les mettre sous forme de paires afin de travailler dessus. Avec plus de temps, il faudrait trier la liste de mots afin de supprimer au moins les mots vides, la ponctuation et les emoticons.</p><br/>
-
-<p align="center">
-  <img src="https://github.com/isabelleysseric/Massive-data-processing/blob/main/images/massive_data_processing_output_6.png" /><br/>
-  <i>Figure: Creation d'une nouvelle base de données MongoDB</i><br/>
-</p>
-<br/>
 <br/>
 
 
