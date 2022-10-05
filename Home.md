@@ -74,7 +74,7 @@
 <p align="justify">Après manipulation avec les requêtes SQL, je constate qu'il serait plus facile de mettre les mots et leurs fréquences sous forme de paires afin de travailler dessus ou bien de garder seulement le ou les mots les plus fréquents pour chaque marque.</p><br/>
 
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Massive-data-processing/blob/main/images/massive_data_processing_output_7.png" /><br/>
+  <img src="https://github.com/isabelleysseric/Massive-data-processing/blob/main/images/massive_data_processing_output_6.png" /><br/>
   <i>Figure: Requête SQL permettant d’afficher les données de la nouvelle base de données</i><br/>
 </p>
 <br/>
@@ -85,7 +85,7 @@
 <p align="justify">Malheureusement, avec les listes de mots et de fréquences, je n'ai pas été capable de sortir une requête convenable.</p><br/>
 
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Massive-data-processing/blob/main/images/massive_data_processing_output_8.png" /><br/>
+  <img src="https://github.com/isabelleysseric/Massive-data-processing/blob/main/images/massive_data_processing_output_7.png" /><br/>
   <i>Figure: Requête SQL permettant d’afficher la marque ayant le mot le plus fréquent.</i><br/>
 </p>
 <br/>
