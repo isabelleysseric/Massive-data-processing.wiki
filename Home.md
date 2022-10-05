@@ -47,17 +47,8 @@
 
 <p align="center">
   <img src="https://github.com/isabelleysseric/Massive-data-processing/blob/main/images/massive_data_processing_output_3.png" /><br/>
-  <i>Figure: Calcul de la fréquence des mots avec la fonction Map Reduce.</i><br/>
-</p>
-<br/>
-<br/>
-
-<p align="justify">
   <img src="https://github.com/isabelleysseric/Massive-data-processing/blob/main/images/massive_data_processing_output_4.png" /><br/>
-</p>
-<p align="center">
-  <img src="https://github.com/isabelleysseric/Massive-data-processing/blob/main/images/massive_data_processing_output_5.png" /><br/>
-  <i>Figure: Calcul du temps d'execution</i><br/>
+  <i>Figure: Calcul de la fréquence des mots avec la fonction Map Reduce.</i><br/>
 </p>
 <br/>
 <br/>
@@ -67,7 +58,7 @@
 <p align="justify">J'ai inséré la liste des mots et leurs fréquences mais par la suite, il serait nécessaire de garder les plus fréquents ou bien un seul mot, celui qui revient le plus souvent.</p><br/>
 
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Massive-data-processing/blob/main/images/massive_data_processing_output_6.png" /><br/>
+  <img src="https://github.com/isabelleysseric/Massive-data-processing/blob/main/images/massive_data_processing_output_5.png" /><br/>
   <i>Figure: Exportation des résultats dans un fichier CSV</i><br/>
 </p>
 <br/>
@@ -78,7 +69,7 @@
 <p align="justify">Après manipulation avec les requêtes SQL, je constate qu'il serait plus facile de les mettre sous forme de paires afin de travailler dessus. Avec plus de temps, il faudrait trier la liste de mots afin de supprimer au moins les mots vides, la ponctuation et les emoticons.</p><br/>
 
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Massive-data-processing/blob/main/images/massive_data_processing_output_7.png" /><br/>
+  <img src="https://github.com/isabelleysseric/Massive-data-processing/blob/main/images/massive_data_processing_output_6.png" /><br/>
   <i>Figure: Creation d'une nouvelle base de données MongoDB</i><br/>
 </p>
 <br/>
@@ -89,7 +80,7 @@
 <p align="justify">Après manipulation avec les requêtes SQL, je constate qu'il serait plus facile de mettre les mots et leurs fréquences sous forme de paires afin de travailler dessus ou bien de garder seulement le ou les mots les plus fréquents pour chaque marque.</p><br/>
 
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Massive-data-processing/blob/main/images/massive_data_processing_output_8.png" /><br/>
+  <img src="https://github.com/isabelleysseric/Massive-data-processing/blob/main/images/massive_data_processing_output_7.png" /><br/>
   <i>Figure: Requête SQL permettant d’afficher les données de la nouvelle base de données</i><br/>
 </p>
 <br/>
