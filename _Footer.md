@@ -1,6 +1,3 @@
-<br/>
-<br/>
-
 [Massive-data-processing](https://github.com/isabelleysseric/Massive-data-processing) (GitHub)
 &nbsp; • &nbsp;[Data-analysis](https://github.com/isabelleysseric/Massive-data-processing/wiki) (Wiki)
 &nbsp; • &nbsp;[isabelleysseric](https://hub.docker.com/u/isabelleysseric) (Docker)
